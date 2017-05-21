@@ -12,17 +12,29 @@ Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehm
 
 **Ziel:** Zwischen großer Lehrbuchsammlung das passende finden und Preisgünstig erschwingen.
 
-**SRP- Analyse**
-* User1 stellt Lehrmaterialien online zur Verfügung.
-* User2 wählt zwischen mehreren Angeboten aus und zahlt.
+## **SRP- Analyse**
+ ### Dienstgeber/Dienstanbieter
+* Erstellen von Userkonten
+* Erstellen von Produkten
+* Aktualisierung von Userkonten und Produkten
+* Löschung von Userkonten und Produkten
+* Stellt Listen zur Verfügung
 
-**Voraussetzungen:**
-* Bereitstellung der User- und Produktdaten
-
-**Funktionen:**
-* Konto anlegen (jeder kann sowohl hochladen als auch erwerben)
-* Nutzerspezifische Einstellungen (Favoritenlisten, Vorschläge etc.)
-* User können sich gegenseitig anschreiben und Informationen austauschen
+### Dienstnutzer:
+* Erstellen des Kontos
+* Online stellen der Produkte
+* Anlegen und bearbeiten der Produktlisten
+* Löschung eigener Listen
 
 
+## **REST API-Analyse**
 
+**Ziel**: Kaufangebote durch individuelle Auswahlkriterien für Produkte finden.
+
+**Breitstellung folgender Daten**: Userdaten und Produktdaten. Ebenso Bereitstellung von Such-/ Favoriten- und Angebotslisten.
+
+**Funktionen**: User anlegen, Produkt anlegen, Listen anlegen. User können durch eigene Auswahlkriterien (wie z.B. Prozentualer Aufgabenanteil oder Kundenrezensionen), bezogen auf das Buch, ihr gewünschtes Produkt finden und sich einen kurzen Überblick zu diesem verschaffen um letztendlich die Entscheidung zum Kauf treffen zu können.
+
+**Zugrundeliegendes Datenmodell**: Datenformat JSON
+
+**Sonstige Anmerkungen**: Keine
