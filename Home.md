@@ -14,17 +14,17 @@ Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehm
 
 ## **SRP- Analyse**
  ### Dienstgeber/Dienstanbieter
-* Erstellen von Userkonten
-* Erstellen von Produkten
-* Aktualisierung von Userkonten und Produkten
-* Löschung von Userkonten und Produkten
-* Stellt Listen zur Verfügung
+* erstellt Userkonten
+* erstellt Produkten
+* aktualisiert Userkonten und Produkten
+* löscht Userkonten und Produkten
+* stellt Listen zur Verfügung
 
 ### Dienstnutzer:
-* Erstellen des Kontos
+
 * Online stellen der Produkte
-* Anlegen und bearbeiten der Produktlisten
-* Löschung eigener Listen
+* Produkte in Listen einfügen
+* Produkte bearbeiten
 
 
 ## **REST API-Analyse**
@@ -40,6 +40,7 @@ Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehm
 **Sonstige Anmerkungen**: Keine
 
 Dienstgeber REST- Spezifikation
+
 
 |Ressource|HTTP-Verbindung|Semantik|Request-Type|Response-Type|
 |--------|-------|------|--------|---------|
