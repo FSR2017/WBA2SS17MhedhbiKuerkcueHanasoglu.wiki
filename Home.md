@@ -38,3 +38,12 @@ Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehm
 **Zugrundeliegendes Datenmodell**: Datenformat JSON
 
 **Sonstige Anmerkungen**: Keine
+
+Dienstgeber REST- Spezifikation
+
+|Ressource|HTTP-Verbindung|Semantik|Request-Type|Response-Type|
+|--------|-------|------|--------|---------|
+|--------|-------|------|--------|---------|
+|--------|-------|------|--------|---------|
+|--------|-------|------|--------|---------|
+|--------|-------|------|--------|---------|
