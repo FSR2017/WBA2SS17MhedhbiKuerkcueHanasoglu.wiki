@@ -43,7 +43,11 @@ Dienstgeber REST- Spezifikation
 
 |Ressource|HTTP-Verbindung|Semantik|Request-Type|Response-Type|
 |--------|-------|------|--------|---------|
-|--------|-------|------|--------|---------|
-|--------|-------|------|--------|---------|
-|--------|-------|------|--------|---------|
-|--------|-------|------|--------|---------|
+|/userkonten|GET|Liefert Informationen über ein bestimmtes Userkonto|applicaton/json|application/json|
+|/userkonten/|POST|Legt ein neues Userkonto an|application/json|application/json|
+|/userkonten/{id}|PUT|Aktualisiert ein bestimmtes Userkonto|application/json|application/json|
+|/userkonten/{id}|DELETE|Löscht ein bestimmtes Userkonto|application/json|application/json|
+|/produkte/|GET|Liefert Informationen über alle Produkte|application/json|application/json|
+|/produkte/|POST|Legt neue Produkte an|application/json|application/json|
+|/produkte/{id}|PUT|Aktualisiert ein bestimmtes Produkt|application/json|application/json|
+|/produkte/{id}|DELETE|Löscht ein bestimmtes Produkt|application/json|application/json|
