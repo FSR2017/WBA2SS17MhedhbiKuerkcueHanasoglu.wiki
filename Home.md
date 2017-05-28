@@ -3,14 +3,13 @@ Welcome to the WBA2SS17MhedhbiKuerkcueHanasoglu wiki!
 # Exposé # 
 
 **Informationsszenario:**
- Can studiert Medieninformatik an der TH Köln und besucht dieses Semester das Modul WBA2 für welches er sich zuvor das passende Lehrbuch gekauft hat. Nach erfolgreichem Abschließen des Moduls benötigt er es nicht mehr, findet es aber zu schade es wegzuschmeißen oder es im Regal stehen zu lassen.
+ Can studiert Medieninformatik im höheren Semester. Im laufe der Zeit ist ihm aufgefallen wieviel Geld er bislang für Lehrbücher ausgegeben hat, welche ihm zwar beim lernen sehr geholfen haben, er sie jedoch nach Beenden der jeweiligen Modules nicht mehr benötigt hat. Sie stehen nun ungenutzt in seinem Regal. Darüber hinaus möchte er sie gerne loswerden um sich etwas nebenbei verdienen zu können.
 
-Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehmen, möchte sich jedoch jetzt schon dafür vorbereiten. Da er von seinen Kommilitonen mehrfach Empfehlungen zum passenden Lehrbuch erhalten hat, beschließt er sich dieses ebenfalls anzuschaffen, hat jedoch nicht die Möglichkeit viel Geld dafür auszugeben.  
-
+Ali beginnt inzwischen mit seinem Studium und merkt ebenfalls nach kurzer Zeit, dass wegen der benötigten Bücher, hohe Kosten auf ihn zukommen werden. Aufgrund seiner finanziellen Lage, ist es ihm zurzeit nicht möglich, alle Bücher neu kaufen zu können und sucht daher nach einer Möglichkeit sie kostengünstig zu erwerben. Darüber hinaus möchte er, vor einem Kauf, einen kurzen Einblick in die Bücher ermöglicht haben.  
+ 
 **Lösung:**
- Die Applikation stellt Can und vielen weiteren Studenten eine Plattform zur Verfügung, um ihre alten Lehrbücher und Unterlagen über das Portal zu vermitteln. Andererseits bietet sie den Usern die Möglichkeit, benötigte Materialien Preisgünstig zu erwerben.
+Die Applikation stellt ihnen nun die Möglichkeit zur Verfügung, gebrauchte Bücher zu kaufen und verkaufen. Dem Käufer wird dabei die Möglichkeit geboten, durch bestimmte Kategorien auszuwählen und sich einen Überblick zum Inhalt des Buches (z.B. Prozentualer Anteil von Aufgabensätzen etc.) verschaffen zu können.
 
-**Ziel:** Zwischen großer Lehrbuchsammlung das passende finden und Preisgünstig erschwingen.
 
 ## **SRP- Analyse**
  ### Dienstgeber/Dienstanbieter
@@ -27,17 +26,21 @@ Währenddessen nimmt sich Ali vor im nächsten Jahr ebenfalls an WBA2 teilzunehm
 * Produkte bearbeiten
 
 
-## **REST API-Analyse**
+## **Analyse für Twitter- API (externer Dienstgeber)**
 
-**Ziel**: Kaufangebote durch individuelle Auswahlkriterien für Produkte finden.
+**Ziel**: Produkte durch verlinken mit anderen teilen. Verwendung hochgeladener Bilder.
 
-**Breitstellung folgender Daten**: Userdaten und Produktdaten. Ebenso Bereitstellung von Such-/ Favoriten- und Angebotslisten.
+**Breitstellung folgender Daten**: Userdaten, Bilder.
 
-**Funktionen**: User anlegen, Produkt anlegen, Listen anlegen. User können durch eigene Auswahlkriterien (wie z.B. Prozentualer Aufgabenanteil oder Kundenrezensionen), bezogen auf das Buch, ihr gewünschtes Produkt finden und sich einen kurzen Überblick zu diesem verschaffen um letztendlich die Entscheidung zum Kauf treffen zu können.
+**Funktionen**: Alben erstellen, Bilder bewerten, Links teilen, Status posten und anderen Usern folgen.
 
 **Zugrundeliegendes Datenmodell**: Datenformat JSON
 
 **Sonstige Anmerkungen**: Keine
+
+## Proof of Concept
+
+Da Twitter für jeden User einen Link zur Verfügung stellt, ist es daher möglich, diese mit unserer Applikation verknüpfen zu können. Somit können die User z.B. ihre hochgeladenen Produkte auf ihre Twitterprofile posten und sie so mit der Community teilen um zeitgleich auch mehr Interessenten für ihr Produkt zu gewinnen.
 
 Dienstgeber REST- Spezifikation
 
