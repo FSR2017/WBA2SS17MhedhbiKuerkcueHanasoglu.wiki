@@ -13,11 +13,43 @@ Die Applikation stellt ihnen nun die Möglichkeit zur Verfügung, gebrauchte Bü
 
 ## **SRP- Analyse**
  ### Dienstgeber/Dienstanbieter
-* erstellt Userkonten
-* erstellt Produkten
-* aktualisiert Userkonten und Produkten
-* löscht Userkonten und Produkten
-* stellt Listen zur Verfügung
+Bücher:
+
+* erstellt Bücher
+* löscht Bücher
+* aktualisiert Bücher
+* listet Bücher auf
+* erstellt Bücher für Studiengänge
+* löscht Bücher für bestimmte Studiengänge
+* aktualisiert Bücher für bestimmte Studiengänge
+* listet Bücher für Studiengänge auf
+* erstellt Bücher für Studienfächer
+* löscht Bücher für bestimmte Studienfächer
+* aktualisiert Bücher für bestimmte Studienfächer
+* listet Bücher für Studienfächer auf 
+
+Studentischer Verkäufer:
+
+* erstellt studentischen Verkäufer
+* löscht studentischen Verkäufer
+* aktualisiert studentischen Verkäufer
+* listet studentischen Verkäufer auf
+* erstellt Bücher die der studentische Verkäufer hat
+* löscht Bücher die der studentische Verkäufer hat
+* aktualisiert Bücher die der studentische Verkäufer hat
+* listet Bücher auf die der studentische Verkäufer hat
+
+Studentischer Käufer:
+
+* erstellt studentischen Käufer
+* löscht studentischen Käufer
+* aktualisiert studentischen Käufer
+* listet studentischen Käufer auf
+* erstellt Warenkorb für den studentischen Käufer
+* löscht Warenkorb für den studentischen Käufer
+* aktualisiert Warenkorb für studentischen Käufer
+* listet Warenkorb für studentischen Käufer auf
+
 
 ### Dienstnutzer:
 
